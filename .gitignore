@@ -1,0 +1,47 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode user state and build products
+*/xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+Build/
+*.hmap
+*.ipa
+*.app/
+*.dSYM/
+*.dSYM.zip
+*.xcarchive/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Packages/
+Package.resolved
+
+# CocoaPods and Carthage
+Pods/
+Carthage/Build/
+
+# Local configuration and signing material
+.env
+.env.*
+*.p12
+*.p8
+*.mobileprovision
+*.provisionprofile
+*.keychain
+*.keychain-db
+
+# User documents and local exports
+*.pdf
+*.pages
+*.numbers
+*.docx
+*.xlsx
+*.zip
+*.dmg
+*.log
